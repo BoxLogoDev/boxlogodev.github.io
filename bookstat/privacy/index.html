@@ -135,13 +135,14 @@
     </div>
     <span class="mark">BookStat</span>
     <h1>개인정보 처리방침</h1>
-    <p class="meta">시행일: BookStat 1.2 출시일부터. 앞의 판은 BookStat 1.1 기준(2026-11-21 공개)이에요.</p>
+    <p class="meta">시행일: BookStat 1.2 출시일부터. 앞의 판은 BookStat 1.1 기준(2026-11-21 공개)이에요. 안드로이드 앱(13번)은 2026-11-29에 더했어요.</p>
 
     <div class="card">
       <h3>이번에 달라지는 것</h3>
       <ul>
         <li>설정에 「스탯 익스페디션에 보내기」가 생겨요. 켜면 오늘 날짜와 오늘 다 읽은 수 하나를 같은 iPhone의 게임 STAT EXPEDITION에 건네요(7번).</li>
         <li>처음에는 꺼져 있고, 켤 때 무엇을 건네는지 먼저 보여 주고 물어요. 끄면 건넨 값을 바로 지워요.</li>
+        <li>Google Play의 안드로이드 앱이 생겨요. 안드로이드 앱에서 다르게 다루는 것은 13번에 모았어요.</li>
         <li>건네는 값은 서버를 거치지 않고 기기 밖으로 나가지 않아요. 책 제목, 지은이, ISBN 같은 책 정보와 쌓은 기록은 건네지 않고, 개발자도 이 값을 받지 않아요. 광고와 책 정보 찾기는 1.1과 같아요.</li>
       </ul>
     </div>
@@ -158,7 +159,7 @@
         <li>책이나 논문을 찾을 때 기기 밖으로 나가는 것은 책 번호(ISBN)와 논문 번호(DOI)뿐이에요. 한국에서 받은 ISBN이면 개발자의 중계 서버를 거쳐 국립중앙도서관에 먼저 묻고, 거기 없거나 다른 나라 책이면 Open Library(openlibrary.org)에 ISBN만 보내요. 논문 정보를 찾을 때는 Crossref(crossref.org)에 DOI만 보내요. 이때 인터넷 통신의 특성상 요청을 받는 곳에는 iPhone의 IP 주소가 보여요(4번).</li>
         <li>표지 사진은 이 iPhone에서만 읽고, 저장하지도 보내지도 않아요(5번).</li>
         <li>카메라는 바코드 스캔과 표지 찍기에만 써요(5번).</li>
-        <li>개발자가 받는 정보는 사용자가 직접 보낸 문의 메일뿐이에요(13번).</li>
+        <li>개발자가 받는 정보는 사용자가 직접 보낸 문의 메일뿐이에요(14번).</li>
       </ul>
     </div>
   </header>
@@ -166,7 +167,7 @@
   <main>
     <section id="s1" aria-labelledby="s1-title">
       <h2 id="s1-title">1. 이 방침이 다루는 범위</h2>
-      <p>이 방침은 iPhone 앱 ‘BookStat(북스탯)’(이하 ‘앱’)에 적용돼요. 앱은 개인 개발자(이하 ‘개발자’)가 만들어 App Store에서 제공해요. 앱이 어떤 정보를 어디에 저장하고, 무엇을 기기 밖으로 보내며, 사용자가 그것을 어떻게 지울 수 있는지 설명해요.</p>
+      <p>이 방침은 iPhone 앱 ‘BookStat(북스탯)’과 Google Play의 안드로이드 앱 ‘BookStat’(이하 함께 ‘앱’)에 적용돼요. 앱은 개인 개발자(이하 ‘개발자’)가 만들어 App Store와 Google Play에서 제공해요. 아래 글은 iPhone 앱을 기준으로 쓰고, 안드로이드 앱에서 다른 점은 13번에 적었어요. 앱이 어떤 정보를 어디에 저장하고, 무엇을 기기 밖으로 보내며, 사용자가 그것을 어떻게 지울 수 있는지 설명해요.</p>
       <p>한국 책 정보를 찾을 때 쓰는 중계 서버(4번)도 개발자가 운영하므로 이 방침이 다뤄요. 이 서버는 Cloudflare의 서비스(Cloudflare Workers) 위에서 돌아가요.</p>
       <p>앱에 들어 있는 Google의 광고 도구가 무엇을 Google로 보내는지도 여기서 설명해요(2번). Google이 그 정보를 어떻게 다루는지는 Google의 방침을 따라요.</p>
       <p>이 안내 페이지와 도움말 페이지는 GitHub Pages에서 제공돼요. 페이지를 열 때 생기는 접속 기록(IP 주소 등)은 GitHub이 자체 방침에 따라 처리하고, 개발자는 그 기록을 받지 않아요. 페이지에는 분석 도구, 쿠키, 바깥 스크립트와 글꼴을 넣지 않았어요.</p>
@@ -174,7 +175,7 @@
 
     <section id="s2" aria-labelledby="s2-title">
       <h2 id="s2-title">2. 수집하는 정보</h2>
-      <p><strong>개발자는 앱을 통해 사용자의 기록이나 개인정보를 받지 않아요.</strong> 예외는 사용자가 직접 보낸 문의 메일뿐이에요(13번). 다만 앱에 들어 있는 Google의 광고 도구가 광고를 보여 주는 데 필요한 정보를 Google로 보내요(아래 「광고」).</p>
+      <p><strong>개발자는 앱을 통해 사용자의 기록이나 개인정보를 받지 않아요.</strong> 예외는 사용자가 직접 보낸 문의 메일뿐이에요(14번). 다만 앱에 들어 있는 Google의 광고 도구가 광고를 보여 주는 데 필요한 정보를 Google로 보내요(아래 「광고」).</p>
       <h3>개발자</h3>
       <ul>
         <li>앱은 쌓은 책의 기록과 사진을 개발자나 다른 누구에게도 보내지 않아요.</li>
@@ -316,7 +317,7 @@
       <p>다만 앱에 들어 있는 Google의 광고 도구가 2번 「광고」에 적은 정보를 Google(Google LLC와 그 계열사)과 Google의 광고 협력사로 보내요. Google은 여러 나라에 있는 서버에서 이 정보를 처리해요. 유럽 경제 지역, 영국, 스위스에서는 동의 화면의 협력사 목록에서 어떤 회사인지 볼 수 있어요.</p>
       <p>개발자는 이 방침과 같거나 더 높은 수준으로 정보를 보호하는 도구만 앱에 넣어요. 앱에 넣은 다른 회사의 도구는 Google의 광고 도구와 그 동의 도구뿐이고, Google은 자신의 개인정보처리방침과 광고 정책에 따라 이 정보를 보호해요.</p>
       <p>Open Library로 가는 ISBN과 Crossref로 가는 DOI는 사용자가 고른 책이나 논문의 정보를 받아 오려고 앱이 직접 보내는 요청이에요(4번). 국립중앙도서관에는 중계 서버가 ISBN만 보내고, 사용자의 IP 주소는 보내지 않아요.</p>
-      <p>중계 서버는 Cloudflare의 서비스(Cloudflare Workers) 위에서 돌아가요. 그래서 중계 서버로 가는 요청(ISBN과 IP 주소)은 Cloudflare를 거치고, Cloudflare는 자체 방침에 따라 그 접속 정보를 처리할 수 있어요. 사용자가 직접 보낸 문의 메일도 제3자에게 제공하지 않아요(13번).</p>
+      <p>중계 서버는 Cloudflare의 서비스(Cloudflare Workers) 위에서 돌아가요. 그래서 중계 서버로 가는 요청(ISBN과 IP 주소)은 Cloudflare를 거치고, Cloudflare는 자체 방침에 따라 그 접속 정보를 처리할 수 있어요. 사용자가 직접 보낸 문의 메일도 제3자에게 제공하지 않아요(14번).</p>
     </section>
 
     <section id="s9" aria-labelledby="s9-title">
@@ -365,8 +366,26 @@
       <p>같은 iPhone의 게임 STAT EXPEDITION에 오늘 다 읽은 수를 건네는 이번 변경은 그 기능이 들어간 버전(BookStat 1.2)이 나오기 전에 이 페이지에 먼저 올리고, App Store의 업데이트 안내에도 적어요.</p>
     </section>
 
+    <section id="s13" aria-labelledby="s13-title">
+      <h2 id="s13-title">13. 안드로이드 앱 (Google Play)</h2>
+      <p>안드로이드 앱도 위 내용과 같아요. 개발자는 기록을 받지 않고, 책·논문을 찾을 때 나가는 것은 ISBN과 DOI뿐이며(4번), 광고는 Google AdMob 배너 하나예요(2번). 다른 점은 아래와 같아요.</p>
+      <h3>기록이 저장되는 곳</h3>
+      <p>쌓은 기록은 이 기기의 앱 전용 저장 공간에만 있어요. 다른 앱은 읽을 수 없어요. 계정과 기기 사이 동기화는 없어요. 기기에서 안드로이드 백업(Google 계정 백업)을 켜 두었다면 앱 데이터가 그 백업에 들어가요. 이 백업은 사용자의 Google 계정에 저장되고 개발자는 볼 수 없어요.</p>
+      <h3>바코드 스캔</h3>
+      <p>바코드 스캔 화면은 Google Play 서비스의 코드 스캐너가 띄워요. 카메라 화면은 기기 안에서 Google Play 서비스가 처리하고, 앱은 읽은 숫자만 받아요. 그래서 앱은 카메라 권한을 받지 않아요.</p>
+      <h3>표지 사진</h3>
+      <p>「사진 찍기」를 고르면 기기의 카메라 앱이 찍은 사진을 앱의 임시 폴더에 넘기고, 앱은 그 사진에서 글자를 읽은 뒤 바로 지워요. 「사진 고르기」는 안드로이드 사진 선택 화면을 써서 고른 사진 한 장만 앱에 보이고, 앱은 사진 권한을 받지 않아요. 글자는 기기 안에서 읽어요(Google ML Kit 글자 인식, Google Play 서비스 안에서 돌아요). 사진을 저장하지도 보내지도 않아요. iPhone 앱의 Apple 기기 내 모델은 쓰지 않아요.</p>
+      <h3>광고와 광고 ID</h3>
+      <p>안드로이드에는 iPhone의 추적 허용 창이 없어요. 대신 Google 광고 도구가 기기의 광고 ID를 써요. 맞춤 광고는 기기 설정의 광고 항목(Google 또는 개인정보 보호 &gt; 광고)에서 끄거나 광고 ID를 지울 수 있어요. 앱의 <span class="path">설정 &gt; 광고 &gt; 광고 설정 열기</span>가 그 화면을 열어요. 광고 도구는 안드로이드의 광고 개인정보 보호 기능(Privacy Sandbox의 광고 주제·측정)을 쓸 수 있도록 그 권한을 함께 선언해요. 이 기능도 기기 설정에서 끌 수 있어요. 유럽 경제 지역, 영국, 스위스에서 먼저 동의를 묻는 것은 iPhone과 같아요.</p>
+      <h3>없는 것</h3>
+      <p>안드로이드 앱에는 Siri·단축어(6번)와 게임 STAT EXPEDITION 연결(7번)이 없어요. 앱 아이콘을 길게 누르면 나오는 「책 쌓기」 바로가기는 앱을 열고 쌓기 화면을 띄우기만 하고, 아무것도 보내지 않아요.</p>
+      <h3>지우는 방법</h3>
+      <p>앱의 <span class="path">설정 &gt; 모든 기록 지우기</span>로 한 번에 지우거나, 앱을 지우면 기기의 기록이 함께 지워져요. 안드로이드 백업에 들어간 사본은 Google 계정의 백업 설정을 따라요.</p>
+      <p>앱이 쓰는 권한: 인터넷과 네트워크 상태(책 정보 찾기와 광고), 광고 ID와 광고 개인정보 보호 기능(광고 도구). 카메라, 사진, 위치, 연락처 권한은 쓰지 않아요.</p>
+    </section>
+
     <section id="contact" aria-labelledby="contact-title">
-      <h2 id="contact-title">13. 문의</h2>
+      <h2 id="contact-title">14. 문의</h2>
       <p>개인정보에 관해 궁금한 점은 개발자에게 메일로 알려 주세요.</p>
       <p>알맞지 않거나 보기 불편한 광고도 이 메일로 알려 주세요. 앱의 <span class="path">설정 &gt; 광고 &gt; 보기 불편한 광고 알리기</span>를 누르면 제목만 채운 메일이 열려요.</p>
       <p>메일: <a href="mailto:choishiam@gmail.com">choishiam@gmail.com</a></p>
@@ -378,13 +397,14 @@
   <div id="en" class="lang-divider" lang="en">
     <span class="mark">BookStat</span>
     <h1>Privacy Policy</h1>
-    <p class="meta">Effective: from the release of BookStat 1.2. The previous version was for BookStat 1.1 (published 2026-11-21).</p>
+    <p class="meta">Effective: from the release of BookStat 1.2. The previous version was for BookStat 1.1 (published 2026-11-21). The Android app (section 13) was added on 2026-11-29.</p>
 
     <div class="card">
       <h3>What is changing</h3>
       <ul>
         <li>Settings gains “Send to STAT EXPEDITION”. When it is on, today’s date and the number of reads you finished today go to the STAT EXPEDITION game on the same iPhone (section 7).</li>
         <li>It is off by default, and before it turns on you see exactly what is shared. Turning it off deletes the shared value right away.</li>
+        <li>BookStat is now also on Google Play for Android. What the Android app does differently is collected in section 13.</li>
         <li>The value never goes through a server or leaves your device. Titles, authors, ISBNs and your records are never included, and the developer does not receive it. Ads and book lookups are the same as in 1.1.</li>
       </ul>
     </div>
@@ -401,13 +421,13 @@
         <li>To find a book or paper, the only things that leave your device are a book number (ISBN) and a paper number (DOI). For an ISBN issued in Korea, BookStat first asks the National Library of Korea through the developer’s relay server; if the book is not found there, or for books from other countries, it sends only the ISBN to Open Library (openlibrary.org). To find a paper, it sends only the DOI to Crossref (crossref.org). Because these are internet requests, whoever receives them can see your iPhone’s IP address (section 4).</li>
         <li>Cover photos are read on this iPhone only. They are never saved or sent (section 5).</li>
         <li>The camera is used only to scan barcodes and to photograph covers (section 5).</li>
-        <li>The only information the developer receives is email you choose to send (section 13).</li>
+        <li>The only information the developer receives is email you choose to send (section 14).</li>
       </ul>
     </div>
 
     <section id="en-s1" aria-labelledby="en-s1-title">
       <h2 id="en-s1-title">1. What this policy covers</h2>
-      <p>This policy applies to the iPhone app “BookStat” (the “app”). The app is made by an individual developer (the “developer”) and provided on the App Store. It explains what the app stores and where, what it sends off your device, and how you can delete it.</p>
+      <p>This policy applies to the iPhone app “BookStat” and the Android app “BookStat” on Google Play (together, the “app”). The app is made by an individual developer (the “developer”) and provided on the App Store and Google Play. The text below is written for the iPhone app; what differs on Android is in section 13. It explains what the app stores and where, what it sends off your device, and how you can delete it.</p>
       <p>The relay server used to look up Korean books (section 4) is also run by the developer, so this policy covers it. It runs on Cloudflare’s service (Cloudflare Workers).</p>
       <p>It also explains what Google’s ad software inside the app sends to Google (section 2). How Google handles that information is governed by Google’s own policies.</p>
       <p>This page and the help page are served by GitHub Pages. Access logs created when a page is opened (such as IP addresses) are handled by GitHub under its own policy, and the developer does not receive them. The pages contain no analytics, cookies, or external scripts or fonts.</p>
@@ -415,7 +435,7 @@
 
     <section id="en-s2" aria-labelledby="en-s2-title">
       <h2 id="en-s2-title">2. Information we collect</h2>
-      <p><strong>The developer does not receive your records or any personal information through the app.</strong> The only exception is email you send yourself (section 13). However, Google’s ad software inside the app sends Google the information needed to show ads (see “Ads” below).</p>
+      <p><strong>The developer does not receive your records or any personal information through the app.</strong> The only exception is email you send yourself (section 14). However, Google’s ad software inside the app sends Google the information needed to show ads (see “Ads” below).</p>
       <h3>The developer</h3>
       <ul>
         <li>The app does not send your book records or photos to the developer or to anyone else.</li>
@@ -549,7 +569,7 @@
       <p>However, Google’s ad software inside the app sends the information listed under “Ads” in section 2 to Google (Google LLC and its affiliates) and Google’s ad partners. Google processes this information on servers in multiple countries. In the European Economic Area, the UK and Switzerland, the partner list on the consent screen shows which companies these are.</p>
       <p>The developer only adds tools that protect information at the same level as this policy or better. The only third-party tools in the app are Google’s ad software and its consent tool, and Google protects this information under its privacy policy and advertising policies.</p>
       <p>The ISBN sent to Open Library and the DOI sent to Crossref are requests the app makes directly to get information about the book or paper you chose (section 4). The relay server sends only the ISBN to the National Library of Korea, not your IP address.</p>
-      <p>The relay server runs on Cloudflare’s service (Cloudflare Workers). Requests to it (the ISBN and your IP address) therefore pass through Cloudflare, which may handle that connection information under its own policy. Email you send is not given to anyone else either (section 13).</p>
+      <p>The relay server runs on Cloudflare’s service (Cloudflare Workers). Requests to it (the ISBN and your IP address) therefore pass through Cloudflare, which may handle that connection information under its own policy. Email you send is not given to anyone else either (section 14).</p>
     </section>
 
     <section id="en-s9" aria-labelledby="en-s9-title">
@@ -598,8 +618,26 @@
       <p>This change, which shares today’s finished count with the STAT EXPEDITION game on the same iPhone, is posted on this page before the version that includes it (BookStat 1.2) is released and is noted in the App Store update notes.</p>
     </section>
 
+    <section id="en-s13" aria-labelledby="en-s13-title">
+      <h2 id="en-s13-title">13. The Android app (Google Play)</h2>
+      <p>The Android app works the same way: the developer does not receive your records, only the ISBN or DOI leaves your device when you look something up (section 4), and the only ad is one Google AdMob banner (section 2). The differences are below.</p>
+      <h3>Where your records are stored</h3>
+      <p>Your records are kept only in the app’s private storage on this device. Other apps cannot read them. There is no account and no sync between devices. If Android backup (Google account backup) is on, the app’s data is included in that backup, which is stored in your Google account; the developer cannot see it.</p>
+      <h3>Barcode scanning</h3>
+      <p>The barcode scanner is shown by the code scanner in Google Play services. The camera feed is processed on the device by Google Play services, and the app receives only the number that was read. The app therefore has no camera permission.</p>
+      <h3>Cover photos</h3>
+      <p>“Take a photo” hands the picture taken by your camera app to a temporary folder of the app; the app reads the text and deletes the photo right away. “Choose a photo” uses the Android photo picker, which shows the app only the one photo you pick, so the app has no photo permission. Text is read on the device (Google ML Kit text recognition, running inside Google Play services). Photos are never saved or sent. Apple’s on-device model used by the iPhone app is not used.</p>
+      <h3>Ads and the advertising ID</h3>
+      <p>Android has no iPhone-style tracking permission prompt. Instead, Google’s ad software uses the device’s advertising ID. You can turn off personalized ads or delete the advertising ID in your device’s ad settings (Google or Privacy &gt; Ads); <span class="path">Settings &gt; Ads &gt; Open ad settings</span> in the app opens that screen. The ad software also declares the permissions for Android’s ad privacy features (Privacy Sandbox topics and measurement), which you can turn off in device settings too. Asking for consent first in the EEA, the UK and Switzerland works as on iPhone.</p>
+      <h3>What the Android app does not have</h3>
+      <p>The Android app has no Siri or Shortcuts (section 6) and no STAT EXPEDITION link (section 7). The “Add a book” shortcut you get by long-pressing the app icon only opens the app on the add screen and sends nothing.</p>
+      <h3>How to delete</h3>
+      <p>Use <span class="path">Settings &gt; Delete all records</span> in the app, or uninstall the app, to delete the records on the device. A copy in your Android backup follows your Google account’s backup settings.</p>
+      <p>Permissions the app uses: internet and network state (book lookups and ads), and the advertising ID and ad privacy features (ad software). It does not use camera, photos, location or contacts permissions.</p>
+    </section>
+
     <section id="en-contact" aria-labelledby="en-contact-title">
-      <h2 id="en-contact-title">13. Contact</h2>
+      <h2 id="en-contact-title">14. Contact</h2>
       <p>If you have questions about privacy, send the developer an email.</p>
       <p>Use the same address to report an ad that isn’t appropriate. In the app, <span class="path">Settings &gt; Ads &gt; Report an ad</span> opens an email with only the subject filled in.</p>
       <p>Email: <a href="mailto:choishiam@gmail.com">choishiam@gmail.com</a></p>
