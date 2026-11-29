@@ -14,7 +14,7 @@
 <meta property="og:title" content="북스탯 도움말">
 <meta property="og:description" content="자주 묻는 질문, 기록 지우는 방법, 문의 방법">
 <meta property="og:url" content="https://boxlogodev.github.io/bookstat/">
-<!-- BookStat 1.1(광고가 들어간 버전) 기준. 2026-11-21 공개. 그 앞의 판은 BookStat 1.0 기준(2026-11-17 공개)이다. -->
+<!-- BookStat 1.2(「탐험가의 야장」 디자인, 스탯 익스페디션 연결) 기준. 그 앞의 판은 BookStat 1.1 기준(2026-11-21 공개), BookStat 1.0 기준(2026-11-17 공개)이다. -->
 <style>
   :root {
     --paper: #F6F3EC;
@@ -185,7 +185,7 @@
   <main>
     <section id="about" aria-labelledby="about-title">
       <h2 id="about-title">북스탯 소개</h2>
-      <p>북스탯은 다 읽은 것을 쌓으면 지식(INT)이 오르는 iPhone 앱이에요. 책, 논문, 웹소설, 어떤 글이든 다 읽은 것 하나가 INT 1이고, 열 개를 쌓을 때마다 레벨이 올라요. 홈은 어두운 상태창이에요. 창 안에서 책 더미가 높아지고, 맨 위 책에는 생각하는 조각상이 앉아 있어요.</p>
+      <p>북스탯은 다 읽은 것을 쌓으면 지식(INT)이 오르는 iPhone 앱이에요. 책, 논문, 웹소설, 어떤 글이든 다 읽은 것 하나가 INT 1이고, 열 개를 쌓을 때마다 레벨이 올라요. 홈은 「탐험가의 야장」 한 장이에요. 서고 풍경 앞에서 책 더미가 높아지고, 맨 위 책 위에는 지식 정령이 떠 있어요.</p>
       <div class="pile" aria-hidden="true">
         <span class="b1000"></span>
         <span class="b100"></span>
@@ -208,6 +208,7 @@
           <li>화면 아래에 배너 광고(Google AdMob)가 있어요. 광고를 보여 주려고 Google의 광고 도구가 기기 식별자, IP 주소, 광고를 본 기록 같은 정보를 Google로 보내요. 추적을 허용하지 않으면 맞춤 광고를 꺼요.</li>
           <li>표지 사진은 이 iPhone에서만 읽고, 저장하지도 보내지도 않아요.</li>
           <li>카메라는 바코드 스캔과 표지 찍기에만 써요.</li>
+          <li>「스탯 익스페디션에 보내기」를 켜면(처음에는 꺼져 있어요) 오늘 다 읽은 수 하나만 같은 iPhone의 게임 STAT EXPEDITION에 건네요. 기기 밖으로 나가지 않아요.</li>
         </ul>
       </div>
     </section>
@@ -237,7 +238,8 @@
         <ul>
           <li>초록 책 열 권이 모이면 파란 책 한 권이 돼요. 파란 책 열 권은 빨간 책 한 권, 빨간 책 열 권은 검정 책 한 권이 돼요.</li>
           <li>예를 들어 1,386권을 읽었다면 아래부터 검정 책 1권, 빨간 책 3권, 파란 책 8권, 초록 책 6권이 쌓여요.</li>
-          <li>큰 책일수록 넓고 두꺼워서 아래에 깔리고, 조각상은 맨 위 책에 앉아요.</li>
+          <li>큰 책일수록 넓고 두꺼워서 아래에 깔리고, 지식 정령은 맨 위 책 위에 떠 있어요.</li>
+          <li>정령은 쌓은 수의 자릿수가 늘 때마다 자라요. 0개면 잠들어 있고, 한 자리면 깨어나고, 두 자리면 자라고, 백 개를 넘기면 활짝 피어요.</li>
           <li>홈 창 아래쪽에서 색마다 몇 권인지 볼 수 있어요.</li>
           <li>더미가 높아지면 그림이 작아지고, 더 높아지면 위아래로 밀어 볼 수 있어요.</li>
         </ul>
@@ -343,6 +345,19 @@
       </div>
 
       <div class="card">
+        <h3>스탯 익스페디션에 보내기는 무엇인가요?</h3>
+        <p>같은 개발자가 만든 게임 STAT EXPEDITION에 오늘 다 읽은 수를 건네는 연결이에요. 게임에서는 원정의 지식 자원이 돼요.</p>
+        <ul>
+          <li><span class="path">설정 &gt; STAT EXPEDITION &gt; 스탯 익스페디션에 보내기</span>에서 켜요. 처음에는 꺼져 있고, 켤 때 무엇을 건네는지 먼저 보여 주고 물어요.</li>
+          <li>건네는 것은 오늘 날짜와 오늘 다 읽은 수, 숫자 하나뿐이에요. 제목, 지은이, ISBN 같은 책 정보와 쌓은 기록은 건네지 않아요.</li>
+          <li>서버를 거치지 않아요. 이 iPhone 안에서 같은 개발자의 앱끼리만 여는 폴더에 적고, 게임이 그것을 읽어요.</li>
+          <li>책을 쌓거나 지울 때, 앱을 열 때 오늘 값으로 다시 적어요. 끄면 건넨 값을 바로 지워요.</li>
+          <li>게임의 「앱에서 기록하기」를 누르면 북스탯의 책 쌓기 화면이 열려요.</li>
+        </ul>
+        <p>자세한 것은 <a href="./privacy/#s7">개인정보 처리방침 7번</a>에 있어요.</p>
+      </div>
+
+      <div class="card">
         <h3>인터넷이 없어도 쓸 수 있나요?</h3>
         <p>네. 책과 논문 정보를 찾는 것만 인터넷이 필요해요. 표지 사진 읽기, 직접 입력, 더미와 연결점 보기는 인터넷 없이 돼요.</p>
       </div>
@@ -359,7 +374,7 @@
 
       <div class="card">
         <h3>어떤 기기와 언어를 지원하나요?</h3>
-        <p>iPhone용 앱이고 iOS 26 이상에서 써요. 화면은 세로로만 보이고, 늘 어두운 화면이에요. 한국어와 영어를 지원하고, iPhone 언어가 한국어가 아니면 영어로 보여요.</p>
+        <p>iPhone용 앱이고 iOS 26 이상에서 써요. 화면은 세로로만 보이고, iPhone의 밝은·어두운 모드를 따라요. 한국어와 영어를 지원하고, iPhone 언어가 한국어가 아니면 영어로 보여요.</p>
       </div>
     </section>
 
@@ -412,7 +427,7 @@
 
     <section id="en-about" aria-labelledby="en-about-title">
       <h2 id="en-about-title">About BookStat</h2>
-      <p>BookStat is an iPhone app where everything you finish raises your INT (knowledge). A book, a paper, a web novel, any read: each one you finish is 1 INT, and every 10 raise your level. Home is a dark status window. Inside it, your pile of books grows taller, and a thinking statue sits on the top book.</p>
+      <p>BookStat is an iPhone app where everything you finish raises your INT (knowledge). A book, a paper, a web novel, any read: each one you finish is 1 INT, and every 10 raise your level. Home is a page of “The Explorer’s Field Journal”. In front of a library scene, your pile of books grows taller, and a Knowledge Spirit floats above the top book.</p>
       <ul class="chips" aria-label="Book colors and how many books each is worth">
         <li class="green">Green book · 1</li>
         <li class="blue">Blue book · 10</li>
@@ -429,6 +444,7 @@
           <li>There is a banner ad (Google AdMob) at the bottom of the screen. To show ads, Google’s ad software sends information such as a device identifier, your IP address and which ads you saw to Google. If you don’t allow tracking, personalized ads are turned off.</li>
           <li>Cover photos are read on this iPhone only. They are never saved or sent.</li>
           <li>The camera is used only to scan barcodes and to photograph covers.</li>
+          <li>If you turn on “Send to STAT EXPEDITION” (off by default), only today’s finished count goes to the STAT EXPEDITION game on the same iPhone. It never leaves your device.</li>
         </ul>
       </div>
     </section>
@@ -459,7 +475,8 @@
         <ul>
           <li>Ten green books become one blue book. Ten blue books become one red book, and ten red books become one black book.</li>
           <li>For example, 1,386 books make a pile of 1 black, 3 red, 8 blue and 6 green books, from the bottom up.</li>
-          <li>Bigger books are wider and thicker, so they sit at the bottom. The statue sits on the top book.</li>
+          <li>Bigger books are wider and thicker, so they sit at the bottom. The Knowledge Spirit floats above the top book.</li>
+          <li>The spirit grows each time your count gains a digit: asleep at 0, awake from 1, grown from 10 and in bloom from 100.</li>
           <li>The bottom of the Home window shows how many books of each color you have.</li>
           <li>As the pile grows, the picture gets smaller. When it grows even taller, you can scroll it up and down.</li>
         </ul>
@@ -565,6 +582,19 @@
       </div>
 
       <div class="card">
+        <h3>What is “Send to STAT EXPEDITION”?</h3>
+        <p>It hands today’s finished count to STAT EXPEDITION, a game by the same developer, where it becomes Knowledge for your expedition.</p>
+        <ul>
+          <li>Turn it on in <span class="path">Settings &gt; STAT EXPEDITION &gt; Send to STAT EXPEDITION</span>. It is off by default, and before it turns on you see exactly what is shared.</li>
+          <li>Only today’s date and how many you finished today: one number. Titles, authors, ISBNs and your records are never included.</li>
+          <li>No server. It is written to a folder on this iPhone that only the developer’s own apps can open, and the game reads it there.</li>
+          <li>The value is updated when you add or remove a read and when you open the app. Turning it off deletes it right away.</li>
+          <li>Tapping “Record in the app” in the game opens BookStat’s add screen.</li>
+        </ul>
+        <p>See <a href="./privacy/#en-s7">section 7 of the privacy policy</a> for details.</p>
+      </div>
+
+      <div class="card">
         <h3>Does it work offline?</h3>
         <p>Yes. Only finding book and paper info needs the internet. Reading a cover photo, typing a book in, and viewing the pile and links all work offline.</p>
       </div>
@@ -581,7 +611,7 @@
 
       <div class="card">
         <h3>Which devices and languages are supported?</h3>
-        <p>BookStat is an iPhone app for iOS 26 or later, shown in portrait only and always in a dark theme. It is available in English and Korean. If your iPhone’s language is not Korean, it is shown in English.</p>
+        <p>BookStat is an iPhone app for iOS 26 or later, shown in portrait only, following your iPhone’s Light or Dark Mode. It is available in English and Korean. If your iPhone’s language is not Korean, it is shown in English.</p>
       </div>
     </section>
 
@@ -624,7 +654,7 @@
   </div>
 
   <footer>
-    <p>BookStat 1.1 기준 안내예요. · This guide is for BookStat 1.1.</p>
+    <p>BookStat 1.2 기준 안내예요. · This guide is for BookStat 1.2.</p>
     <p>© 2026 BoxLogoDev</p>
   </footer>
 </div>
