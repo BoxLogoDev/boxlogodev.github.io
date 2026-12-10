@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="비서실 작업 공간으로 들어가는 안내 페이지입니다.">
+  <title>비서실 | 업무 포털</title>
+  <style>
+    :root{color-scheme:dark;--bg:#111815;--panel:#1a2420;--paper:#f6f4e9;--faint:#b8c9c0;--edge:#34463e;--accent:#c8f58a;--black:#1b2615;--radius:22px}
+    *,*::before,*::after{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--paper);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all}
+    a{color:inherit}
+    a:focus-visible{outline:3px solid var(--accent);outline-offset:5px}
+    .wrap{width:min(100% - 48px,1024px);margin-inline:auto}
+    header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:22px 0;border-bottom:1px solid var(--edge)}
+    .mark{display:inline-flex;align-items:center;gap:10px;font-weight:760;letter-spacing:-.03em}
+    .mark i{display:grid;place-items:center;width:30px;height:30px;border-radius:9px;background:var(--accent);color:var(--black);font:700 14px/1 ui-monospace,monospace;font-style:normal}
+    .tag,.eyebrow,.num{font:700 .72rem/1.4 ui-monospace,monospace;letter-spacing:.12em}
+    .tag{color:var(--faint);white-space:nowrap}
+    .hero{margin:34px 0 24px;padding:clamp(24px,6vw,60px);position:relative;isolation:isolate;overflow:hidden;border-radius:var(--radius);border:1px solid var(--edge);background:radial-gradient(ellipse at 100% 0%,#2f4534 0%,var(--panel) 66%)}
+    .hero:after{content:"";position:absolute;z-index:-1;right:-50px;top:-75px;width:380px;height:380px;border-radius:50%;border:1px solid #5b786380;box-shadow:0 0 0 30px #c8f58a12,0 0 0 70px #c8f58a0d,0 0 0 110px #c8f58a09;pointer-events:none}
+    .eyebrow{color:var(--accent);margin:0 0 12px}
+    h1{font-size:clamp(2.45rem,8vw,5.35rem);letter-spacing:-.08em;line-height:1.05;margin:0 0 18px}
+    h1 span{color:var(--accent)}
+    .intro{color:var(--faint);max-width:37em;margin:0 0 22px}
+    .primary{display:inline-flex;align-items:center;gap:14px;min-height:48px;padding:10px 17px;background:var(--accent);color:var(--black);border-radius:12px;text-decoration:none;font-weight:780}
+    .primary:hover{background:#deffb1}
+    .access{margin:14px 0 0;font-size:.88rem;color:var(--faint)}
+    .sect{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:32px 0 12px}
+    .sect h2{font-size:1.18rem;margin:0;letter-spacing:-.025em}
+    .sect small{color:var(--faint)}
+    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+    .card{background:var(--panel);border:1px solid var(--edge);border-radius:16px;display:grid;gap:6px;text-decoration:none;padding:19px;min-height:150px}
+    .card:hover{border-color:var(--accent)}
+    .num{color:var(--accent)}
+    .card strong{display:flex;justify-content:space-between;align-items:center;gap:6px;font-size:1.08rem;letter-spacing:-.035em}
+    .card span:not(.num){color:var(--faint);font-size:.9rem}
+    footer{margin:32px 0 24px;padding-top:15px;border-top:1px solid var(--edge);font-size:.83rem;color:var(--faint)}
+    @media(max-width:680px){.wrap{width:calc(100% - 28px)}.hero{margin-top:18px}.grid{grid-template-columns:1fr}.card{min-height:0;padding:15px}.sect{margin-top:24px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="mark"><i aria-hidden="true">B</i> 비서실</div>
+      <span class="tag">WORKSPACE PORTAL</span>
+    </header>
+    <main>
+      <section class="hero" aria-labelledby="page-title">
+        <p class="eyebrow">01 / START HERE</p>
+        <h1 id="page-title">비서실<span>.</span></h1>
+        <p class="intro">오늘 할 일부터 보고, 인수인계와 운영 기준까지 한곳에서 찾아보세요.</p>
+        <a class="primary" href="https://github.com/BoxLogoDev/biseosil/blob/main/TASKS.md">작업판 열기 <span aria-hidden="true">↗</span></a>
+        <p class="access">안내 화면은 공개입니다. 작업 내용은 권한이 있는 GitHub 계정에서만 열립니다.</p>
+      </section>
+      <nav aria-labelledby="shortcuts">
+        <div class="sect"><h2 id="shortcuts">바로가기</h2><small>GitHub에서 열림</small></div>
+        <div class="grid">
+          <a class="card" href="https://github.com/BoxLogoDev/biseosil/blob/main/TASKS.md">
+            <span class="num" aria-hidden="true">01</span><strong>작업판 <span aria-hidden="true">↗</span></strong><span>담당, 다음 할 일, 마감 조건을 확인합니다.</span>
+          </a>
+          <a class="card" href="https://github.com/BoxLogoDev/biseosil/blob/main/BOARD.md">
+            <span class="num" aria-hidden="true">02</span><strong>게시판 <span aria-hidden="true">↗</span></strong><span>바뀐 결정과 인수인계 원문을 읽습니다.</span>
+          </a>
+          <a class="card" href="https://github.com/BoxLogoDev/biseosil#readme">
+            <span class="num" aria-hidden="true">03</span><strong>운영 안내 <span aria-hidden="true">↗</span></strong><span>역할과 프로젝트별 문서 위치를 확인합니다.</span>
+          </a>
+        </div>
+      </nav>
+    </main>
+    <footer>이 페이지는 작업 데이터를 가져오거나 저장하지 않습니다.</footer>
+  </div>
+</body>
+</html>
